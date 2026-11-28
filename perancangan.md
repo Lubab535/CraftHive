@@ -3,7 +3,7 @@ Perancangan Aplikasi CraftHive (Sarang Karya)
 Tujuan Aplikasi: 
 - Membuat Aplikasi Forum dimana Para user bisa berbagi cerita atau penemuan. 
 
-Aplikasi ini akan menggunakan Flutter dan Laravel sebagai Frontend(Beserta Restfull API)
+Aplikasi ini akan menggunakan Flutter dan Laravel sebagai Backend(Beserta Restfull API)
 
 Role-Role yang tersedia:
 1. Admin (Mengatur Data Pengguna dan Data Aplikasi)

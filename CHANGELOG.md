@@ -21,6 +21,8 @@ Dokumentasi ini mencatat perubahan yang dilakukan pada proyek CraftHive beserta 
 - Menambahkan laporan konten dan endpoint moderasi untuk meninjau atau menyembunyikan postingan/komentar.
 - Menambahkan endpoint dashboard trending dan aktivitas terbaru serta endpoint admin untuk mengelola pengguna dan kategori.
 - Menambahkan kategori awal melalui seeder. Seeder tidak lagi membuat akun demo dengan kata sandi bawaan.
+- Menambahkan akun uji lokal untuk admin, moderator, dan dua anggota. Atur `CRAFTHIVE_TEST_ACCOUNT_PASSWORD` (minimal 12 karakter) di `.env` sebelum menjalankan seeder; akun uji hanya dibuat di lingkungan `local` atau `testing`.
+- Menambahkan dokumentasi OpenAPI 3.0 untuk endpoint API dan antarmuka Swagger UI pada `/api/documentation`. Spesifikasi JSON tersedia melalui endpoint `/docs`; buat atau perbarui dengan `php artisan l5-swagger:generate`.
 - Memodelkan katalog sebagai postingan forum sesuai tujuan CraftHive dan referensi aplikasi mirip Reddit; data penerbit dan stok buku tidak diterapkan.
 
 ### Aplikasi Flutter
@@ -42,6 +44,8 @@ Dokumentasi ini mencatat perubahan yang dilakukan pada proyek CraftHive beserta 
 ### Cara menggunakan
 
 - Jalankan migrasi dan seeder dengan `php artisan migrate --seed`.
+- Untuk membuat akun uji, isi `CRAFTHIVE_TEST_ACCOUNT_PASSWORD` pada `.env` dengan kata sandi lokal minimal 12 karakter sebelum menjalankan seeder.
+- Buka dokumentasi interaktif Swagger di `/api/documentation`; setelah perubahan endpoint, perbarui dokumen dengan `php artisan l5-swagger:generate`.
 - Promosikan akun yang sudah terdaftar menjadi admin melalui terminal tepercaya: `php artisan app:promote-user-to-admin email@example.com`.
 - Jalankan `php artisan storage:link` agar gambar postingan dari disk `public` dapat diakses.
 - Kirim token hasil registrasi/login pada header `Authorization: Bearer <token>`.
